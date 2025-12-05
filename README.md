@@ -1,0 +1,1 @@
+solutions for https://leetgpu.com/
